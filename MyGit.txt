@@ -1,0 +1,7 @@
+git clone https://github.com/Load1NGox/GUI_Class_2026_Load1NGox.git
+
+git add .
+git config --global user.email "jevor360@gmail.com"
+git config --global user.name "Load1NGox"
+git commit -m "20260317"
+git push -u origin main
