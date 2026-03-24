@@ -1,6 +1,6 @@
 ﻿namespace GUI_Class_2026_Load1NGox
 {
-    partial class Form1
+    partial class frm_BigForm
     {
         /// <summary>
         /// 設計工具所需的變數。
@@ -28,13 +28,37 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.components = new System.ComponentModel.Container();
+            this.btn_FuckMe = new System.Windows.Forms.Button();
+            this.SuspendLayout();
+            // 
+            // btn_FuckMe
+            // 
+            this.btn_FuckMe.Location = new System.Drawing.Point(534, 319);
+            this.btn_FuckMe.Margin = new System.Windows.Forms.Padding(5, 4, 5, 4);
+            this.btn_FuckMe.Name = "btn_FuckMe";
+            this.btn_FuckMe.Size = new System.Drawing.Size(101, 35);
+            this.btn_FuckMe.TabIndex = 0;
+            this.btn_FuckMe.Text = "FUCK ME";
+            this.btn_FuckMe.UseVisualStyleBackColor = true;
+            this.btn_FuckMe.Click += new System.EventHandler(this.btn_FuckMe_Click);
+            // 
+            // frm_BigForm
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 17F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
-            this.Text = "Form1";
+            this.ClientSize = new System.Drawing.Size(1178, 653);
+            this.Controls.Add(this.btn_FuckMe);
+            this.Font = new System.Drawing.Font("微軟正黑體", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
+            this.Margin = new System.Windows.Forms.Padding(5, 4, 5, 4);
+            this.Name = "frm_BigForm";
+            this.Text = "超大視窗";
+            this.ResumeLayout(false);
+
         }
 
         #endregion
+
+        private System.Windows.Forms.Button btn_FuckMe;
     }
 }
 

@@ -16,7 +16,7 @@ namespace GUI_Class_2026_Load1NGox
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new Form1());
+            Application.Run(new frm_BigForm());
         }
     }
 }
