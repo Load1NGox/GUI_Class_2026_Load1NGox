@@ -19,10 +19,22 @@ namespace GUI_Class_2026_Load1NGox
 
         private void btn_FuckMe_Click(object sender, EventArgs e)
         {
-            if (btn_FuckMe)
+            if (btn_FuckMe.Text =="FUCK ME")
+                btn_FuckMe.Text ="SUCK ME";
 
-            else if ()
+            else if (btn_FuckMe.Text =="SUCK ME")
+                     btn_FuckMe.Text ="FUCK ME";
 
+            if (lbl.SuckMe.Text =="SUCK ME")
+                lbl.SuckMe.Text ="FUCK ME";
+
+            else if (lbl.SuckMe.Text =="FUCK ME")
+                     lbl.SuckMe.Text ="SUCK ME";
+        }
+
+        private void label1_Click(object sender, EventArgs e)
+        {
+           
         }
     }
 }

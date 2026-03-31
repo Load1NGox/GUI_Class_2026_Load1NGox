@@ -1,0 +1,10 @@
+C:\Users\MEGAS\Desktop\GUI_Class_2026_Load1NGox\GUI_Class_2026_Load1NGox\obj\Debug\GUI_Class_2026_Load1NGox.csproj.AssemblyReference.cache
+C:\Users\MEGAS\Desktop\GUI_Class_2026_Load1NGox\GUI_Class_2026_Load1NGox\obj\Debug\GUI_Class_2026_Load1NGox.frm_BigForm.resources
+C:\Users\MEGAS\Desktop\GUI_Class_2026_Load1NGox\GUI_Class_2026_Load1NGox\obj\Debug\GUI_Class_2026_Load1NGox.Properties.Resources.resources
+C:\Users\MEGAS\Desktop\GUI_Class_2026_Load1NGox\GUI_Class_2026_Load1NGox\obj\Debug\GUI_Class_2026_Load1NGox.csproj.GenerateResource.cache
+C:\Users\MEGAS\Desktop\GUI_Class_2026_Load1NGox\GUI_Class_2026_Load1NGox\obj\Debug\GUI_Class_2026_Load1NGox.csproj.CoreCompileInputs.cache
+C:\Users\MEGAS\Desktop\GUI_Class_2026_Load1NGox\GUI_Class_2026_Load1NGox\bin\Debug\GUI_Class_2026_Load1NGox.exe.config
+C:\Users\MEGAS\Desktop\GUI_Class_2026_Load1NGox\GUI_Class_2026_Load1NGox\bin\Debug\GUI_Class_2026_Load1NGox.exe
+C:\Users\MEGAS\Desktop\GUI_Class_2026_Load1NGox\GUI_Class_2026_Load1NGox\bin\Debug\GUI_Class_2026_Load1NGox.pdb
+C:\Users\MEGAS\Desktop\GUI_Class_2026_Load1NGox\GUI_Class_2026_Load1NGox\obj\Debug\GUI_Class_2026_Load1NGox.exe
+C:\Users\MEGAS\Desktop\GUI_Class_2026_Load1NGox\GUI_Class_2026_Load1NGox\obj\Debug\GUI_Class_2026_Load1NGox.pdb

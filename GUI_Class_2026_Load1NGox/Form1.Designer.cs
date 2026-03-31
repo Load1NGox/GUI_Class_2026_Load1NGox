@@ -29,6 +29,7 @@
         private void InitializeComponent()
         {
             this.btn_FuckMe = new System.Windows.Forms.Button();
+            this.lbl_SuckMe = new System.Windows.Forms.Label();
             this.SuspendLayout();
             // 
             // btn_FuckMe
@@ -42,23 +43,36 @@
             this.btn_FuckMe.UseVisualStyleBackColor = true;
             this.btn_FuckMe.Click += new System.EventHandler(this.btn_FuckMe_Click);
             // 
+            // lbl_SuckMe
+            // 
+            this.lbl_SuckMe.AutoSize = true;
+            this.lbl_SuckMe.Location = new System.Drawing.Point(531, 298);
+            this.lbl_SuckMe.Name = "lbl_SuckMe";
+            this.lbl_SuckMe.Size = new System.Drawing.Size(66, 17);
+            this.lbl_SuckMe.TabIndex = 1;
+            this.lbl_SuckMe.Text = "SUCK ME";
+            this.lbl_SuckMe.Click += new System.EventHandler(this.label1_Click);
+            // 
             // frm_BigForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 17F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(1178, 653);
+            this.Controls.Add(this.lbl_SuckMe);
             this.Controls.Add(this.btn_FuckMe);
             this.Font = new System.Drawing.Font("微軟正黑體", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
             this.Margin = new System.Windows.Forms.Padding(5, 4, 5, 4);
             this.Name = "frm_BigForm";
             this.Text = "超大視窗";
             this.ResumeLayout(false);
+            this.PerformLayout();
 
         }
 
         #endregion
 
         private System.Windows.Forms.Button btn_FuckMe;
+        private System.Windows.Forms.Label lbl_SuckMe;
     }
 }
 
