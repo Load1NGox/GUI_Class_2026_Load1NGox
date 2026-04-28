@@ -1,0 +1,10 @@
+C:\Users\MEGAS\Desktop\GUI_Class_2026_Load1NGox\TEST\bin\Debug\TEST.exe.config
+C:\Users\MEGAS\Desktop\GUI_Class_2026_Load1NGox\TEST\bin\Debug\TEST.exe
+C:\Users\MEGAS\Desktop\GUI_Class_2026_Load1NGox\TEST\bin\Debug\TEST.pdb
+C:\Users\MEGAS\Desktop\GUI_Class_2026_Load1NGox\TEST\obj\Debug\TEST.csproj.AssemblyReference.cache
+C:\Users\MEGAS\Desktop\GUI_Class_2026_Load1NGox\TEST\obj\Debug\TEST.TEST.resources
+C:\Users\MEGAS\Desktop\GUI_Class_2026_Load1NGox\TEST\obj\Debug\TEST.Properties.Resources.resources
+C:\Users\MEGAS\Desktop\GUI_Class_2026_Load1NGox\TEST\obj\Debug\TEST.csproj.GenerateResource.cache
+C:\Users\MEGAS\Desktop\GUI_Class_2026_Load1NGox\TEST\obj\Debug\TEST.csproj.CoreCompileInputs.cache
+C:\Users\MEGAS\Desktop\GUI_Class_2026_Load1NGox\TEST\obj\Debug\TEST.exe
+C:\Users\MEGAS\Desktop\GUI_Class_2026_Load1NGox\TEST\obj\Debug\TEST.pdb
