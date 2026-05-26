@@ -30,6 +30,7 @@
         {
             this.btn_FuckMe = new System.Windows.Forms.Button();
             this.lbl_SuckMe = new System.Windows.Forms.Label();
+            this.checkBox1 = new System.Windows.Forms.CheckBox();
             this.SuspendLayout();
             // 
             // btn_FuckMe
@@ -53,11 +54,22 @@
             this.lbl_SuckMe.Text = "SUCK ME";
             this.lbl_SuckMe.Click += new System.EventHandler(this.label1_Click);
             // 
+            // checkBox1
+            // 
+            this.checkBox1.AutoSize = true;
+            this.checkBox1.Location = new System.Drawing.Point(534, 263);
+            this.checkBox1.Name = "checkBox1";
+            this.checkBox1.Size = new System.Drawing.Size(94, 21);
+            this.checkBox1.TabIndex = 2;
+            this.checkBox1.Text = "checkBox1";
+            this.checkBox1.UseVisualStyleBackColor = true;
+            // 
             // frm_BigForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 17F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(1178, 653);
+            this.Controls.Add(this.checkBox1);
             this.Controls.Add(this.lbl_SuckMe);
             this.Controls.Add(this.btn_FuckMe);
             this.Font = new System.Drawing.Font("微軟正黑體", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
@@ -73,6 +85,7 @@
 
         private System.Windows.Forms.Button btn_FuckMe;
         private System.Windows.Forms.Label lbl_SuckMe;
+        private System.Windows.Forms.CheckBox checkBox1;
     }
 }
 
